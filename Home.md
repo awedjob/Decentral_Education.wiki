@@ -1,1 +1,2 @@
 # Decentraland Documentation
+These are a series of documents to describe how to do things on the Decentraland platform for the beginner and advanced beginner user. It has been divided into three main topics or standards. Each standard has multiple benchmarks or learning outcomes that describe specific skills and demonstrable tasks a new user can complete after applying a particular document.
