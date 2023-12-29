@@ -10,3 +10,4 @@ The creation of anything for Decentraland in any capacity is considered developm
 A large number of decisions about Decentraland are handled via the **_Decentraland Decentralized Autonomous Organization_** (DCL DAO). Each wallet that holds at least one MANA coin, DCL NAME, or DCL LAND is eligible to vote in the DCL DAO. 
 
 ## Social
+A majority of the Decentraland Daily Active Users (DAUs) will encounter the virtual world in this area. Logging in as a guest and checking out a fashion show, gallery opening, or festival is how most spend their time in this open metaverse.
