@@ -4,6 +4,7 @@
 ## B
 * blockchain
 ## C
+* channels
 * chat
 ## D
 * Discord
@@ -13,6 +14,8 @@
 * emote
 * estate
 ## F
+* friends
+* friend request
 ## G
 ## H
 ## I
