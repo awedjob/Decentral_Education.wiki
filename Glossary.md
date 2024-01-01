@@ -4,13 +4,14 @@
 * wearable
 * scene load radius
 * blockchain
-* SDK - Software Development Kit
+* Software Development Kit (SDK)
 * ambient occlusion
 * object culling
 * parcel
 * emote
-* NFT - Non-Fungible Token
+* Non-Fungible Token (NFT)
 * token
 * smart contract
+* Peer to Peer (P2P)
 
 
