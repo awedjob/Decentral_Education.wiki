@@ -47,7 +47,6 @@
 * Voice Chat (VC)
 ## W
 * wearable
-## X
-## Y
-## Z
+* weight painting
+## X, Y, Z
 
