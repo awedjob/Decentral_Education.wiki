@@ -6,6 +6,7 @@
 ## C
 * channels
 * chat
+* computer generated image (CGI)
 ## D
 * Discord
 * Daily Active Users (DAUs)
@@ -35,14 +36,17 @@
 * profile
 ## Q
 ## R
+* rugged
 ## S
 * scene load radius
 * smart contract
 * Software Development Kit (SDK)
 * stream
 ## T
+* texture
 * token
 ## U
+* user
 ## V
 * Voice Chat (VC)
 ## W
