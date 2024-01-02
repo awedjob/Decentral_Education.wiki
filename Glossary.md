@@ -1,8 +1,10 @@
 ## 123
 ## A
 * ambient occlusion
+* autodance
 ## B
 * blockchain
+* bloom
 ## C
 * channels
 * chat
