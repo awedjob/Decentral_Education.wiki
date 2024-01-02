@@ -10,8 +10,10 @@
 * chat
 * computer generated image (CGI)
 ## D
-* Discord
+* dApp
 * Daily Active Users (DAUs)
+* Discord
+* district
 * Direct Message (DM)
 ## E
 * emote
