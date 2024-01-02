@@ -11,3 +11,6 @@ A large number of decisions about Decentraland are handled via the **_Decentrala
 
 ## Social
 A majority of the Decentraland Daily Active Users (DAUs) will encounter the virtual world in this area. Logging in as a guest and checking out a fashion show, gallery opening, or festival is how most spend their time in this open metaverse.
+
+## DAO Grant
+All of this work is made possible by a grant through the Decentraland DAO. You can read more about it here: [Decentral Ed v2.0](https://decentraland.org/governance/proposal/?id=4e3914f0-60cd-11ee-b14c-4954da90424e)
