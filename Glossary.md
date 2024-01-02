@@ -59,6 +59,7 @@
 * voice chat (VC)
 * voting power (VP)
 ## W
+* WASD - the four letter keys of a QWERTY keyboard that are used to move an avatar in four main directions inside Decentraland. W = forward, A = left, S = backward, D = right.
 * we're all gonna make it (WAGMI)
 * wearable
 * weight painting
