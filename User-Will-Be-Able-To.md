@@ -1,3 +1,5 @@
+This is our brainstorming document. It will help us find out what documents to create based on the objectives and benchmarks we want each new user to achieve. 
+
 Each one of our documents has at its base, the general objective that you, the user, will be able to do new things.
 
 * Buy a name
