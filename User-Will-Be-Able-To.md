@@ -12,3 +12,5 @@ Each one of our documents has at its base, the general objective that you, the u
 * ETH MANA to Polygon MANA
 * add a screen
 * stream video to the parcel
+* create an event on the Events page
+* publish a scene to their DCL World
