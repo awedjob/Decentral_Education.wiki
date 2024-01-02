@@ -10,3 +10,5 @@ Each one of our documents has at its base, the general objective that you, the u
 * convert fiat money to crypto-currency
 * convert crypto token A to crypto token B
 * ETH MANA to Polygon MANA
+* add a screen
+* stream video to the parcel
