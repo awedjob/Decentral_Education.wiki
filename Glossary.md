@@ -10,8 +10,9 @@
 * chat
 * computer generated image (CGI)
 ## D
-* dApp
 * Daily Active Users (DAUs)
+* decentralized Application (dApp)
+* decentralized finance (DeFi)
 * Discord
 * district
 * Direct Message (DM)
@@ -28,8 +29,10 @@
 * inventory
 ## J
 ## K
+* key performance indicator (KPI)
 ## L
 ## M
+* metrics
 ## N
 * Non-Fungible Token (NFT)
 ## O
@@ -38,6 +41,7 @@
 * parcel
 * Peer to Peer (P2P)
 * profile
+* proposal
 ## Q
 ## R
 * rugged
@@ -52,8 +56,10 @@
 ## U
 * user
 ## V
-* Voice Chat (VC)
+* voice chat (VC)
+* voting power (VP)
 ## W
+* we're all gonna make it (WAGMI)
 * wearable
 * weight painting
 * world - 
