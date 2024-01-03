@@ -14,3 +14,5 @@ Each one of our documents has at its base, the general objective that you, the u
 * stream video to the parcel
 * create an event on the Events page
 * publish a scene to their DCL World
+* teleport to a new location using commands
+* change realm to a DCL World
