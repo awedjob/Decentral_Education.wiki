@@ -3,6 +3,7 @@ If you want to have your very own, unique name, you've come to the right place. 
 
 1. Make sure you have enough Ethereum MANA in your wallet. The current fee for a DCL NAME is 100 ETH MANA.To see the current price of ETH MANA in U.S. Dollars (USD) go [here](https://www.coingecko.com/en/coins/decentraland).
 2. To see if you have 100 ETH MANA, go to [decentraland.org](https://decentraland.org/) and look at the numbers beside your profile circle image in the upper right corner of the window.
+
 ![ETH MANA and Polygon MANA totals next to your profile picture](https://bafkreieazbqmalpmn6voy42apo3phbr7ctkyv5ydviwrzygjsoz4ictiai.ipfs.nftstorage.link/)
 
 The number next to the hexagon is your ETH MANA total. The number next to the diamond is your Polygon MANA total. This wallet has 8.24 ETH MANA and 1.33 Polygon MANA. The holder of this wallet needs to add at least 92 additional ETH MANA to their wallet. You can visit this page for more information about how to add MANA to your wallet.
