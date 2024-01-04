@@ -7,4 +7,5 @@ If you want to have your very own, unique name, you've come to the right place. 
 ![ETH MANA and Polygon MANA totals next to your profile picture](https://bafkreieazbqmalpmn6voy42apo3phbr7ctkyv5ydviwrzygjsoz4ictiai.ipfs.nftstorage.link/)
 
 The number next to the hexagon is your ETH MANA total. The number next to the diamond is your Polygon MANA total. This wallet has 8.24 ETH MANA and 1.33 Polygon MANA. The holder of this wallet needs to add at least 92 additional ETH MANA to their wallet. You can visit this page for more information about how to add MANA to your wallet.
+
 3. To "Claim your unique NAME" you can go a couple of different routes.
