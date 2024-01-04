@@ -8,4 +8,8 @@ If you want to have your very own, unique name, you've come to the right place. 
 
 The number next to the hexagon is your ETH MANA total. The number next to the diamond is your Polygon MANA total. This wallet has 8.24 ETH MANA and 1.33 Polygon MANA. The holder of this wallet needs to add at least 92 additional ETH MANA to their wallet. You can visit this page for more information about how to add MANA to your wallet.
 
-3. You can "Claim your unique NAME" [here](https://decentraland.org/builder/claim-name) in the Builder section of Decentraland.
+3. You can "Claim your unique NAME" at [https://decentraland.org/builder/claim-name](https://decentraland.org/builder/claim-name) in the Builder section of Decentraland. 
+
+![Claim your Decentraland NAME on this page: https://decentraland.org/builder/claim-name](https://bafkreifzclis5twvqkl4dzl6mpwmdxrioe7ywkkqr4bstftqhew5mq7mqy.ipfs.nftstorage.link/)
+
+4. If this is the first time you are purchasing a NAME you will need to "Authorize the Marketplace contract to operate MANA on your behalf on Ethereum." You can check to see if you have that set up [here](https://decentraland.org/marketplace/settings).
