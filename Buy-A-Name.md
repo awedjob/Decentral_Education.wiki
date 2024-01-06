@@ -19,6 +19,8 @@ The number next to the ⬡ hexagon is your ETH MANA total. The number next to th
 
 ![Claim your Decentraland NAME on this page: https://decentraland.org/builder/claim-name](https://bafkreifzclis5twvqkl4dzl6mpwmdxrioe7ywkkqr4bstftqhew5mq7mqy.ipfs.nftstorage.link/)
 
+ -Click the + symbol in the upper right corner of the page, just below your avatar profile picture. 
+
 You can also claim a NAME in the **NAMEs** section in the marketplace [https://decentraland.org/marketplace/names/claim](https://decentraland.org/marketplace/names/claim)
 
-4. If this is the first time you are purchasing a NAME you will need to "Authorize the Marketplace contract to operate MANA on your behalf on Ethereum." You can check to see if you have that set up [here](https://decentraland.org/marketplace/settings).
+4. If this is the first time you are purchasing a NAME you will need to "...authorize the DCLControllerV2 contract to operate MANA on your behalf in Decentraland." You can check on which authorizations you have set up [here](https://decentraland.org/marketplace/settings).
