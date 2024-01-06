@@ -1,0 +1,1 @@
+# How to add mana to your preferred wallet for Decentraland purchases
