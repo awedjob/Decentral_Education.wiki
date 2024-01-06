@@ -1,4 +1,4 @@
-# Buy A Name
+# What's in a NAME?
 If you want to have your very own unique NAME, you've come to the right place. After completing these steps you will have a name that looks like this: _**name.dcl.eth**_. It will be a one of a kind name without the # symbol and four random letters or numbers after it. Decentraland NAMES are secondary level domains on the [Ethereum Naming Sercie (ENS)](https://ens.domains/).
 
 ## Benefits of having a DCL NAME are:
@@ -18,5 +18,7 @@ The number next to the ⬡ hexagon is your ETH MANA total. The number next to th
 3. You can "Claim your unique NAME" at [https://decentraland.org/builder/claim-name](https://decentraland.org/builder/claim-name) in the Builder section of Decentraland. 
 
 ![Claim your Decentraland NAME on this page: https://decentraland.org/builder/claim-name](https://bafkreifzclis5twvqkl4dzl6mpwmdxrioe7ywkkqr4bstftqhew5mq7mqy.ipfs.nftstorage.link/)
+
+You can also claim a NAME in the **NAMEs** section in the marketplace [https://decentraland.org/marketplace/names/claim](https://decentraland.org/marketplace/names/claim)
 
 4. If this is the first time you are purchasing a NAME you will need to "Authorize the Marketplace contract to operate MANA on your behalf on Ethereum." You can check to see if you have that set up [here](https://decentraland.org/marketplace/settings).
