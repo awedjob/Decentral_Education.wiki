@@ -15,12 +15,20 @@ If you want to have your very own unique NAME, you've come to the right place. A
 
 The number next to the ⬡ hexagon is your ETH MANA total. The number next to the ◇ diamond is your Polygon MANA total. This wallet has 8.24 ETH MANA and 1.33 Polygon MANA. The holder of this wallet needs to add at least 92 additional ETH MANA to their wallet. You can visit [this page](https://github.com/awedjob/Decentral_Education/wiki/Add-MANA-to-Your-Wallet) for more information about how to add MANA to your wallet.
 
-3. You can "Claim your unique NAME" at [https://decentraland.org/builder/claim-name](https://decentraland.org/builder/claim-name) in the Builder section of Decentraland. 
-
 ![Claim your Decentraland NAME on this page: https://decentraland.org/builder/claim-name](https://bafkreifzclis5twvqkl4dzl6mpwmdxrioe7ywkkqr4bstftqhew5mq7mqy.ipfs.nftstorage.link/)
 
- -Click the + symbol in the upper right corner of the page, just below your avatar profile picture. 
+3. You can "Claim your unique NAME" at [https://decentraland.org/builder/claim-name](https://decentraland.org/builder/claim-name) in the Builder section of Decentraland. 
+
+![Claiming a NAME from the Builder page](https://bafkreictaqpfwhx7jl4z36qooccphsv4a6jvdwmsjvbpoab5xziwlvj63i.ipfs.nftstorage.link/)
+
+4. Click the + symbol in the upper right corner of the page, just below your avatar profile picture. 
+
+5. Type in the NAME you want (it is limited to 15 alphanumeric characters)
+ - No spaces
+ - Decentraland will recognize capitalized letters. You may want to use CamelCase; for example _**FirstLast**_.
+
+6. Re-enter your name to confirm your selection
+
+7. If this is the first time you are purchasing a NAME you will need to "...authorize the DCLControllerV2 contract to operate MANA on your behalf in Decentraland." You can check on which authorizations you have set up [here](https://decentraland.org/marketplace/settings).
 
 You can also claim a NAME in the **NAMEs** section in the marketplace [https://decentraland.org/marketplace/names/claim](https://decentraland.org/marketplace/names/claim)
-
-4. If this is the first time you are purchasing a NAME you will need to "...authorize the DCLControllerV2 contract to operate MANA on your behalf in Decentraland." You can check on which authorizations you have set up [here](https://decentraland.org/marketplace/settings).
