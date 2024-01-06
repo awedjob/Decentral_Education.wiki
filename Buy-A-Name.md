@@ -13,7 +13,7 @@ If you want to have your very own unique NAME, you've come to the right place. A
 
 ![ETH MANA and Polygon MANA totals next to your profile picture](https://bafkreieazbqmalpmn6voy42apo3phbr7ctkyv5ydviwrzygjsoz4ictiai.ipfs.nftstorage.link/)
 
-The number next to the ⬡ hexagon is your ETH MANA total. The number next to the ◇ diamond is your Polygon MANA total. This wallet has 8.24 ETH MANA and 1.33 Polygon MANA. The holder of this wallet needs to add at least 92 additional ETH MANA to their wallet. You can visit this page for more information about how to add MANA to your wallet.
+The number next to the ⬡ hexagon is your ETH MANA total. The number next to the ◇ diamond is your Polygon MANA total. This wallet has 8.24 ETH MANA and 1.33 Polygon MANA. The holder of this wallet needs to add at least 92 additional ETH MANA to their wallet. You can visit [this page](https://github.com/awedjob/Decentral_Education/wiki/Add-MANA-to-Your-Wallet) for more information about how to add MANA to your wallet.
 
 3. You can "Claim your unique NAME" at [https://decentraland.org/builder/claim-name](https://decentraland.org/builder/claim-name) in the Builder section of Decentraland. 
 
