@@ -1,12 +1,19 @@
 # Buy A Name
-If you want to have your very own, unique name, you've come to the right place. After completing these steps you will have a name that looks like this: _**name.dcl.eth**_. It will be a one of a kind name without the # symbol and four random letters or numbers after it. Decentraland NAMES are secondary level domains on the [Ethereum Naming Sercie (ENS)](https://ens.domains/).
+If you want to have your very own unique NAME, you've come to the right place. After completing these steps you will have a name that looks like this: _**name.dcl.eth**_. It will be a one of a kind name without the # symbol and four random letters or numbers after it. Decentraland NAMES are secondary level domains on the [Ethereum Naming Sercie (ENS)](https://ens.domains/).
 
+## Benefits of having a DCL NAME are:
+* unique identity in Decentraland
+* DCL World virtual space
+* 100 Voting Power (VP) in the DCL DAO
+* 100 Mb file size limit per world
+
+## Steps to Buy A Name
 1. Make sure you have enough Ethereum MANA in your wallet. The current fee for a DCL NAME is 100 ETH MANA.To see the current price of ETH MANA in U.S. Dollars (USD) go [here](https://www.coingecko.com/en/coins/decentraland).
 2. To see if you have 100 ETH MANA, go to [decentraland.org](https://decentraland.org/) and look at the numbers beside your profile circle image in the upper right corner of the window.
 
 ![ETH MANA and Polygon MANA totals next to your profile picture](https://bafkreieazbqmalpmn6voy42apo3phbr7ctkyv5ydviwrzygjsoz4ictiai.ipfs.nftstorage.link/)
 
-The number next to the hexagon is your ETH MANA total. The number next to the diamond is your Polygon MANA total. This wallet has 8.24 ETH MANA and 1.33 Polygon MANA. The holder of this wallet needs to add at least 92 additional ETH MANA to their wallet. You can visit this page for more information about how to add MANA to your wallet.
+The number next to the ⬡ hexagon is your ETH MANA total. The number next to the ◇ diamond is your Polygon MANA total. This wallet has 8.24 ETH MANA and 1.33 Polygon MANA. The holder of this wallet needs to add at least 92 additional ETH MANA to their wallet. You can visit this page for more information about how to add MANA to your wallet.
 
 3. You can "Claim your unique NAME" at [https://decentraland.org/builder/claim-name](https://decentraland.org/builder/claim-name) in the Builder section of Decentraland. 
 
