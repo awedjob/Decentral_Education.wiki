@@ -3,6 +3,7 @@ This is our brainstorming document. It will help us find out what documents to c
 Each one of our documents has at its base, the general objective that you, the user, will be able to do new things. New things such as:
 
 * Buy a name
+* Add MANA to your Wallet
 * Buy a wearable
 * move through a scene
 * use an emote
