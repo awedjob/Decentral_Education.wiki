@@ -23,12 +23,21 @@ The number next to the ⬡ hexagon is your ETH MANA total. The number next to th
 
 4. Click the + symbol in the upper right corner of the page, just below your avatar profile picture. 
 
-5. Type in the NAME you want (it is limited to 15 alphanumeric characters)
+5. Type in the NAME you want 
+ - Limited to 15 alphanumeric characters
  - No spaces
- - Decentraland will recognize capitalized letters. You may want to use CamelCase; for example _**FirstLast**_.
+ - Decentraland will recognize capitalized letters. You may want to use CamelCase; for example _**AwedJob**_.
 
 6. Re-enter your name to confirm your selection
 
 7. If this is the first time you are purchasing a NAME you will need to "...authorize the DCLControllerV2 contract to operate MANA on your behalf in Decentraland." You can check on which authorizations you have set up [here](https://decentraland.org/marketplace/settings).
+
+8. Click "AUTHORIZE"
+
+9. Click "Next" and "Approve" in the wallet's pop-up window
+
+![Authorize the contract to operat MANA on your behalf](https://bafkreias6uqb7bfy2z5vxtelmovqqlqvywlgt3coydqkni2v2jn3q6tw2y.ipfs.nftstorage.link/)
+
+10.
 
 You can also claim a NAME in the **NAMEs** section in the marketplace [https://decentraland.org/marketplace/names/claim](https://decentraland.org/marketplace/names/claim)
