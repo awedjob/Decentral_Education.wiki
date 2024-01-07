@@ -32,12 +32,16 @@ The number next to the ⬡ hexagon is your ETH MANA total. The number next to th
 
 7. If this is the first time you are purchasing a NAME you will need to "...authorize the DCLControllerV2 contract to operate MANA on your behalf in Decentraland." You can check on which authorizations you have set up [here](https://decentraland.org/marketplace/settings).
 
+![Authorize the contract to operat MANA on your behalf](https://bafkreias6uqb7bfy2z5vxtelmovqqlqvywlgt3coydqkni2v2jn3q6tw2y.ipfs.nftstorage.link/)
+
 8. Click "AUTHORIZE"
 
 9. Click "Next" and "Approve" in the wallet's pop-up window
 
-![Authorize the contract to operat MANA on your behalf](https://bafkreias6uqb7bfy2z5vxtelmovqqlqvywlgt3coydqkni2v2jn3q6tw2y.ipfs.nftstorage.link/)
+![Confirm Transaction](https://bafkreiafpudrdrmgqlyvxnb67ztkjaizzv3cxrdeupvgyejteathytviem.ipfs.nftstorage.link/)
 
-10.
+10. Click "CONFIRM TRANSACTION" in the "Complete Your Purchase" window.
+
+11. Confirm the transaction on your wallet
 
 You can also claim a NAME in the **NAMEs** section in the marketplace [https://decentraland.org/marketplace/names/claim](https://decentraland.org/marketplace/names/claim)
