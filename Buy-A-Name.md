@@ -46,4 +46,8 @@ The number next to the ⬡ hexagon is your ETH MANA total. The number next to th
 
 12. The purchase will appear on the "Latest Activity" page and soon after on the "Names" page in the Builder section of Decentraland: [https://decentraland.org/builder/names](https://decentraland.org/builder/names)
 
+If you want to go back and review the "Latest Activity" for a wallet later, just click on the clock icon in the upper right corner of the Decentraland.org website:
+
+![ETH MANA and Polygon MANA totals next to your profile picture](https://bafkreieazbqmalpmn6voy42apo3phbr7ctkyv5ydviwrzygjsoz4ictiai.ipfs.nftstorage.link/)
+
 You can also claim a NAME in the **NAMEs** section in the marketplace [https://decentraland.org/marketplace/names/claim](https://decentraland.org/marketplace/names/claim)
