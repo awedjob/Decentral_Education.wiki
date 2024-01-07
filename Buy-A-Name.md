@@ -42,6 +42,8 @@ The number next to the ⬡ hexagon is your ETH MANA total. The number next to th
 
 10. Click "CONFIRM TRANSACTION" in the "Complete Your Purchase" window.
 
-11. Confirm the transaction on your wallet
+11. "Confirm" the transaction on your wallet
+
+12. The purchase will appear on the "Latest Activity" page and soon after on the "Names" page in the Builder section of Decentraland: [https://decentraland.org/builder/names](https://decentraland.org/builder/names)
 
 You can also claim a NAME in the **NAMEs** section in the marketplace [https://decentraland.org/marketplace/names/claim](https://decentraland.org/marketplace/names/claim)
