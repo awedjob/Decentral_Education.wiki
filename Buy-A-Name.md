@@ -1,6 +1,8 @@
 # What's in a NAME?
 If you want to have your very own unique NAME, you've come to the right place. After completing these steps you will have a name that looks like this: _**name.dcl.eth**_. It will be a one of a kind name without the # symbol and four random letters or numbers after it. Decentraland NAMES are secondary level domains on the [Ethereum Naming Sercie (ENS)](https://ens.domains/).
 
+![Claim your Decentraland NAME on this page: https://decentraland.org/builder/claim-name](https://bafkreifzclis5twvqkl4dzl6mpwmdxrioe7ywkkqr4bstftqhew5mq7mqy.ipfs.nftstorage.link/)
+
 ## Benefits of having a DCL NAME are:
 * unique identity in Decentraland
 * DCL World virtual space
@@ -14,8 +16,6 @@ If you want to have your very own unique NAME, you've come to the right place. A
 ![ETH MANA and Polygon MANA totals next to your profile picture](https://bafkreieazbqmalpmn6voy42apo3phbr7ctkyv5ydviwrzygjsoz4ictiai.ipfs.nftstorage.link/)
 
 The number next to the ⬡ hexagon is your ETH MANA total. The number next to the ◇ diamond is your Polygon MANA total. This wallet has 8.24 ETH MANA and 1.33 Polygon MANA. The holder of this wallet needs to add at least 92 additional ETH MANA to their wallet. You can visit [this page](https://github.com/awedjob/Decentral_Education/wiki/Add-MANA-to-Your-Wallet) for more information about how to add MANA to your wallet.
-
-![Claim your Decentraland NAME on this page: https://decentraland.org/builder/claim-name](https://bafkreifzclis5twvqkl4dzl6mpwmdxrioe7ywkkqr4bstftqhew5mq7mqy.ipfs.nftstorage.link/)
 
 3. You can "Claim your unique NAME" at [https://decentraland.org/builder/claim-name](https://decentraland.org/builder/claim-name) in the Builder section of Decentraland. 
 
