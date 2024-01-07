@@ -19,8 +19,6 @@ The number next to the ⬡ hexagon is your ETH MANA total. The number next to th
 
 3. You can "Claim your unique NAME" at [https://decentraland.org/builder/claim-name](https://decentraland.org/builder/claim-name) in the Builder section of Decentraland. 
 
-![Claiming a NAME from the Builder page](https://bafkreictaqpfwhx7jl4z36qooccphsv4a6jvdwmsjvbpoab5xziwlvj63i.ipfs.nftstorage.link/)
-
 4. Click the + symbol in the upper right corner of the page, just below your avatar profile picture. 
 
 5. Type in the NAME you want 
@@ -32,17 +30,19 @@ The number next to the ⬡ hexagon is your ETH MANA total. The number next to th
 
 7. If this is the first time you are purchasing a NAME you will need to "...authorize the DCLControllerV2 contract to operate MANA on your behalf in Decentraland." You can check on which authorizations you have set up [here](https://decentraland.org/marketplace/settings).
 
-![Authorize the contract to operat MANA on your behalf](https://bafkreias6uqb7bfy2z5vxtelmovqqlqvywlgt3coydqkni2v2jn3q6tw2y.ipfs.nftstorage.link/)
+![Claiming a NAME from the Builder page](https://bafkreictaqpfwhx7jl4z36qooccphsv4a6jvdwmsjvbpoab5xziwlvj63i.ipfs.nftstorage.link/)
 
 8. Click "AUTHORIZE"
 
 9. Click "Next" and "Approve" in the wallet's pop-up window
 
-![Confirm Transaction](https://bafkreiafpudrdrmgqlyvxnb67ztkjaizzv3cxrdeupvgyejteathytviem.ipfs.nftstorage.link/)
+![Authorize the contract to operat MANA on your behalf](https://bafkreias6uqb7bfy2z5vxtelmovqqlqvywlgt3coydqkni2v2jn3q6tw2y.ipfs.nftstorage.link/)
 
 10. Click "CONFIRM TRANSACTION" in the "Complete Your Purchase" window.
 
 11. "Confirm" the transaction on your wallet
+
+![Confirm Transaction](https://bafkreiafpudrdrmgqlyvxnb67ztkjaizzv3cxrdeupvgyejteathytviem.ipfs.nftstorage.link/)
 
 12. The purchase will appear on the "Latest Activity" page and soon after on the "Names" page in the Builder section of Decentraland: [https://decentraland.org/builder/names](https://decentraland.org/builder/names)
 
